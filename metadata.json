@@ -1,0 +1,6 @@
+{
+  "name": "MarketScope",
+  "description": "Interactive stock market period summary site with multi-ticker charts, sector performance, and financial analysis tools between any two dates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
